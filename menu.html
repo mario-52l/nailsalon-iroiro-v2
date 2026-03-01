@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu | nailsalon iroiro</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Noto+Sans:ital,wght@0,100..900;1,100..900&family=Playfair+Display:ital@0;1&family=Raleway&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+
+    <main>
+        <div class="page-bg" aria-hidden="true"></div>
+        <section id="menu" class="menu">
+
+            <div class="menu-page-inner">
+                <button class="toggle-btn" aria-label="メニューを開く" aria-expanded="false">
+                    <span class="line"></span>
+                    <span class="line"></span>
+                    <span class="line"></span>
+                    <span class="toggle-text">Menu</span>
+                </button>
+
+                <div id="mask"></div>
+
+                <nav class="drawer-nav" aria-label="グローバルメニュー">
+                    <ul>
+                        <li><a href="./index.html">Home</a></li>
+                        <li><a href="./detail.html">About</a></li>
+                        <li><a href="./menu.html">Menu</a></li>
+                        <li><a href="./index.html#contact">Contact</a></li>
+                    </ul>
+                </nav>
+                <!-- 白いカード -->
+                <div class="menu-card" aria-label="メニュー一覧">
+
+
+                    <div class="menu-header-inner">
+                        <nav>
+                            <ul class="nav-menu">
+                                <li><a href="index.html">Home</a></li>
+                                <li><a href="detail.html">About</a></li>
+                                <li><a href="menu.html" aria-current="page">Menu</a></li>
+                                <li><a href="index.html#contact">Contact</a></li>
+                            </ul>
+                        </nav>
+
+                    </div>
+                    <h2 class="section-title section-title--menu">Menu</h2>
+
+                    <ul class="menu-detail" id="menuList">
+                        <!-- ここは好きに増やしてOK（data-imgがポイント） -->
+                        <li class="menu-row" data-img="img/onecolor.jpg">
+                            <span class="menu-name">ワンカラー</span>
+                            <span class="menu-price">¥6,000</span>
+                        </li>
+                        <li class="menu-row" data-img="img/gradation.jpg">
+                            <span class="menu-name">グラデーション</span>
+                            <span class="menu-price">¥7,000</span>
+                        </li>
+                        <li class="menu-row" data-img="img/french.jpg">
+                            <span class="menu-name">フレンチネイル</span>
+                            <span class="menu-price">¥8,000</span>
+                        </li>
+
+                        <li class="menu-row" data-img="img/maogel-one.jpg">
+                            <span class="menu-name">maogel ワンカラー</span>
+                            <span class="menu-price">¥7,000</span>
+                        </li>
+                        <li class="menu-row" data-img="img/maogel-gra.jpg">
+                            <span class="menu-name">maogel グラデーション</span>
+                            <span class="menu-price">¥8,000</span>
+                        </li>
+
+                        <li class="menu-row" data-img="img/add.jpg">
+                            <span class="menu-name">1色追加</span>
+                            <span class="menu-price">¥200</span>
+                        </li>
+                        <li class="menu-row" data-img="img/art.jpg">
+                            <span class="menu-name">1本アート</span>
+                            <span class="menu-price">¥500</span>
+                        </li>
+
+                        <li class="menu-row" data-img="img/fixed.jpg">
+                            <span class="menu-name">定額ネイル</span>
+                            <span class="menu-price">¥7,000〜</span>
+                        </li>
+
+                        <li class="menu-row" data-img="img/foot-one.jpg">
+                            <span class="menu-name">フットワンカラー</span>
+                            <span class="menu-price">¥8,000</span>
+                        </li>
+                        <li class="menu-row" data-img="img/foot-fixed.jpg">
+                            <span class="menu-name">フット定額デザイン</span>
+                            <span class="menu-price">¥9,000</span>
+                        </li>
+                        <li class="menu-row" data-img="img/foot-care.jpg">
+                            <span class="menu-name">フット角質ケア</span>
+                            <span class="menu-price">¥4,000</span>
+                        </li>
+
+                        <li class="menu-row" data-img="img/fillin.jpg">
+                            <span class="menu-name">フィルイン</span>
+                            <span class="menu-price">¥1,500</span>
+                        </li>
+                        <li class="menu-row" data-img="img/off.jpg">
+                            <span class="menu-name">ピールオフ</span>
+                            <span class="menu-price">¥1,000</span>
+                        </li>
+                        <li class="menu-row" data-img="img/off.jpg">
+                            <span class="menu-name">オフのみ</span>
+                            <span class="menu-price">¥3,000</span>
+                        </li>
+                    </ul>
+
+                    <p class="menu-note">※表示価格はすべて税抜きです。</p>
+                </div>
+
+                <div class="menu-visual" aria-hidden="true">
+                    <div class="menu-circle top-left">
+                        <img src="img/onecolor2.jpg" alt="">
+                    </div>
+                    <div class="menu-circle top-right">
+                        <img src="img/french.jpg" alt="">
+                    </div>
+                    <div class="menu-circle bottom-left">
+                        <img src="img/maogelonecolor.jpg" alt="">
+                    </div>
+                    <div class="menu-circle bottom-right">
+                        <img src="img/maogelgrade.jpg" alt="">
+                    </div>
+                </div>
+
+            </div>
+        </section>
+    </main>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="js/main.js"></script>
+</body>
+
+</html>
